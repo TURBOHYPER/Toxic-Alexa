@@ -9,7 +9,7 @@
 </p>
 </div>
 <p align="center">
-Project created by <a href="https://github.com/TURBOHYPER">Turbo-Jifi</a> to make it public
+Toxic Alexa will return with a new version (V6) made by <a href="https://github.com/TURBOHYPER">Turbo</a> to make it public
     <br>
        | © |
         Reserved |
