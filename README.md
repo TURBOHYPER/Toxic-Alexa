@@ -121,7 +121,7 @@ Developer, Base, Bug Fixes, Modules| Developer, Base, Bug Fixes, Modules |  Bug
   </div>
     
     
-
+Toxic Alexa will return with new version and feature (V6)
 
 ## License
 This project is protected by `GNU General Public Licence v3.0` license.
