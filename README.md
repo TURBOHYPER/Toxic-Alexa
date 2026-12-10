@@ -15,7 +15,7 @@ Toxic Alexa will return with a new version (V6) made by <a href="https://github.
         Reserved |
     <br> 
 </p>
- 
+  
 ![Profile Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/TURBOHYPER/Toxic-Alexa&title=Toxic-Alexa%20Views)
 
 ## Setup
